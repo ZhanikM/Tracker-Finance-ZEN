@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Financial tracker</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="shortcut icon" type="image/png" href="/icons/main_icon.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:400,500,600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Навигация -->
+    <header class="header">
+      <div class="container">
+        <nav class="header__nav">
+          <p class="header__nav-title">Welcome to Financial Tracker</p>
+          <img src="/icons/main_icon.png" alt="main__icon__img" class="logo" />
+          <div class="authorization">
+            <button class="sign-in">Sign in</button>
+            <button class="sign-up">Sign up</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- Основной контейнер -->
+    <main class="main">
+      <div class="container main__content">
+        <div class="main__left">
+          <h3 class="main__left__title">Keep an eye on the finances</h3>
+          <p class="main__left__text">
+            Enter your expenses, track income, and analyze statistics with
+            convenient charts.
+          </p>
+          <button class="cta-btn">Get Started</button>
+        </div>
+        <div class="main__right">
+          <img
+            src="/icons/dashboard.png"
+            alt="dashboard preview"
+            class="dashboard-img"
+          />
+        </div>
+      </div>
+
+      <!-- Блок преимуществ -->
+      <section class="features">
+        <div class="container features__list">
+          <div class="feature-card">
+            <img src="/icons/graphic.png" alt="chart" class="feature-icon" />
+            <h4>Visual Statistics</h4>
+            <p>
+              Clear graphs and charts for better understanding of your finances.
+            </p>
+          </div>
+          <div class="feature-card">
+            <img src="/icons/shield.png" alt="security" class="feature-icon" />
+            <h4>Data Security</h4>
+            <p>Your financial data is safely protected and encrypted.</p>
+          </div>
+          <div class="feature-card">
+            <img src="/icons/money.png" alt="money" class="feature-icon" />
+            <h4>Budget Planning</h4>
+            <p>Plan your monthly budget and keep track of spending limits.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2025 Financial Tracker. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
